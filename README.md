@@ -66,7 +66,7 @@ Arabic classical literature and Indonesian translation.
 
 - Focus: Academic Translation & NLP
 - Technologies: Python, AI, Markdown
-- Status: In Development
+- Status: Version <a href= "https://github.com/Student-060195229/Academic-Translation/releases/tag/v2.1.0"> V2.1.0 </a>  released
 
 ### 🧪 Gizen Labs
 Exploring practical technology solutions
