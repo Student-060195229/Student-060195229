@@ -26,7 +26,7 @@
   </p>
 
   <p>
-    🎓 Faculty of Science and Technology, Open University of Indonesia<br>
+    🎓 Faculty of Science and Technology, Universitas Terbuka of Indonesia <br>
     💻 Software Engineering &amp; Artificial Intelligence<br>
     📍 Madiun, East Java, Indonesia
   </p>
