@@ -93,13 +93,11 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
     width="48%"
   />
 
-  <a href="https://github.com/Student-060195229?tab=repositories">
-    <img
-      src="assets/repositories-button.svg"
-      alt="Browse my repositories on GitHub"
-      height="44"
-    />
-  </a>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4"
+    alt="Most used programming languages"
+    width="41%"
+  />
 
 </div>
 
