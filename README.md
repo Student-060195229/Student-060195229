@@ -55,8 +55,6 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 
 ---
 
----
-
 ## 🚀 Featured Projects
 
 A selection of projects where I explore ideas,
