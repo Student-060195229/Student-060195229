@@ -62,8 +62,8 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 <div align="left">
 
 <img
-  src="https://skillicons.dev/icons?i=javascript,typescript,python"
-  alt="JavaScript, TypeScript, and Python"
+  src="https://skillicons.dev/icons?i=javascript,typescript,python,html,css,php,bash"
+  alt="JavaScript, TypeScript, Python, HTML, CSS, PHP, and Bash"
   height="45"
 />
 
