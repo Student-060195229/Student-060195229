@@ -106,7 +106,10 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 <div align="center">
 
   <a href="https://github.com/Student-060195229">
-    View contribution activity on GitHub
+    <img
+      src="https://img.shields.io/badge/View%20Contribution%20Activity-3fb950?style=for-the-badge&logo=github&logoColor=white"
+      alt="View contribution activity on GitHub"
+    />
   </a>
 
 </div>
