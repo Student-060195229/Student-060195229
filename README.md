@@ -10,7 +10,7 @@
 
   <!-- Circular Profile Picture -->
   <img
-  src="https://wsrv.nl/?url=https%3A%2F%2Fgithub.com%2FStudent-63173.png&w=240&h=240&fit=cover&mask=circle&v=2"
+  src="https://avatars.githubusercontent.com/u/264286828?v=4"
   alt="Mu'iz Hilmi's profile picture"
   width="120"
   height="120"
@@ -88,13 +88,13 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Student-63173&show_icons=true&hide_border=true&bg_color=0b1410&title_color=3fb950&icon_color=3fb950&text_color=f0fdf4"
+    src="https://github-readme-stats.vercel.app/api?username=Student-060195229&show_icons=true&hide_border=true&bg_color=0b1410&title_color=3fb950&icon_color=3fb950&text_color=f0fdf4"
     alt="Mu'iz Hilmi's GitHub statistics"
     width="48%"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Student-63173&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4"
     alt="Most used programming languages"
     width="41%"
   />
@@ -106,7 +106,7 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 <div align="center">
 
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Student-63173&bg_color=0b1410&color=f0fdf4&line=3fb950&point=2f81f7&area=true&area_color=166534&hide_border=true&radius=8&custom_title=Contribution%20Activity"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Student-060195229&bg_color=0b1410&color=f0fdf4&line=3fb950&point=2f81f7&area=true&area_color=166534&hide_border=true&radius=8&custom_title=Contribution%20Activity"
     alt="GitHub contribution activity"
     width="100%"
   />
