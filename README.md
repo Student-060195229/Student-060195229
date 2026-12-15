@@ -96,7 +96,7 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4"
+    src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4](https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4)"
     alt="Most used programming languages"
     width="41%"
   />
