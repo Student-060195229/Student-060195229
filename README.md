@@ -74,10 +74,12 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 <div align="left">
 
 <img
-  src="https://skillicons.dev/icons?i=git,github,nextjs,nodejs,supabase"
-  alt="Git, GitHub, Next.js, Node.js, and Supabase"
+  src="https://skillicons.dev/icons?i=git,github,nextjs,nodejs,supabase,vercel,cloudflare"
+  alt="Git, GitHub, Next.js, Node.js, Supabase, Vercel, and Cloudflare"
   height="45"
 />
+
+<p><strong>Also exploring:</strong> Antigravity · Neon · Google AI Studio · Zed</p>
 
 </div>
 
