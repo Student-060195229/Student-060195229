@@ -55,6 +55,45 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 
 ---
 
+---
+
+## 🚀 Featured Projects
+
+A selection of projects where I explore ideas,
+solve problems, and develop practical technology solutions.
+
+### 📚 Academic Translation
+An academic translation project focused on
+Arabic classical literature and Indonesian translation.
+
+- Focus: Academic Translation & NLP
+- Technologies: Python, AI, Markdown
+- Status: In Development
+
+### 🧪 Gizen Labs
+Exploring practical technology solutions
+for business operations and productivity.
+
+- Focus: AI Solutions & Business Automation
+- Technologies: AI, Software Engineering
+- Status: Ongoing
+
+---
+
+## 🔬 What I'm Building
+
+I believe technology should solve meaningful problems.
+
+Currently, I'm interested in developing solutions
+that connect technology with real-world needs.
+
+My focus includes:
+
+- Practical AI applications
+- Business process automation
+- Educational technology
+- Digital product development
+
 ## 🛠️ Technologies I'm Exploring
 
 ### Languages
@@ -83,6 +122,21 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 
 </div>
 
+---
+
+## 🧠 How I Approach Technology
+
+I believe understanding matters more than simply
+using tools or following trends.
+
+My learning approach focuses on:
+
+- Understanding the fundamentals.
+- Exploring how systems work.
+- Solving problems through structured thinking.
+- Building, testing, and improving solutions.
+
+Technology is a tool. Creating meaningful value is the goal.
 ---
 
 ## 📊 GitHub Statistics
@@ -116,6 +170,15 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 
 </div>
 
+---
+
+## 🎯 Areas of Interest
+
+- Software Architecture
+- Artificial Intelligence
+- Business Systems & Automation
+- Data & Information Systems
+- Digital Product Development
 ---
 
 ## 🎯 My Direction
