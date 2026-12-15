@@ -150,13 +150,6 @@ I want to keep building my technical skills, exploring meaningful problems, and 
 
   <br><br>
 
-  <strong>LinkedIn</strong><br>
-  <a href="https://www.linkedin.com/in/muiz-hilmi">
-    linkedin.com/in/muiz-hilmi
-  </a>
-
-  <br><br>
-
   <sub>
     Thanks for visiting my profile. Let's keep learning and building.
   </sub>
@@ -170,7 +163,7 @@ I want to keep building my technical skills, exploring meaningful problems, and 
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSco32k4rLNHCgCUs_0g-laTFHpMIfgpXejzGRXLBOFkVXoPaQ/viewform" target="_blank" rel="noopener noreferrer">
     <img
       src="https://img.shields.io/badge/Open%20Contact%20Form-3fb950?style=for-the-badge&logo=googleforms&logoColor=white"
-      alt="Open contact form"
+      alt="Open Survey form"
     />
   </a>
 
