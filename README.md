@@ -94,7 +94,11 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
   />
 
   <a href="https://github.com/Student-060195229?tab=repositories">
-    Browse my repositories on GitHub
+    <img
+      src="assets/repositories-button.svg"
+      alt="Browse my repositories on GitHub"
+      height="44"
+    />
   </a>
 
 </div>
