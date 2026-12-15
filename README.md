@@ -92,6 +92,8 @@ My focus includes:
 - Educational technology
 - Digital product development
 
+---
+
 ## 🛠️ Technologies I'm Exploring
 
 ### Languages
