@@ -167,7 +167,12 @@ I want to keep building my technical skills, exploring meaningful problems, and 
 
 <div align="center">
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSco32k4rLNHCgCUs_0g-laTFHpMIfgpXejzGRXLBOFkVXoPaQ/viewform?embedded=true" width="700" height="520" frameborder="0" marginheight="0" marginwidth="0">Memuat…</iframe>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSco32k4rLNHCgCUs_0g-laTFHpMIfgpXejzGRXLBOFkVXoPaQ/viewform" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://img.shields.io/badge/Open%20Contact%20Form-3fb950?style=for-the-badge&logo=googleforms&logoColor=white"
+      alt="Open contact form"
+    />
+  </a>
 
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0b1410%2C45%3A166534%2C100%3A3fb950&height=100&section=footer&animation=fadeIn"
