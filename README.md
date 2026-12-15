@@ -105,11 +105,9 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 
 <div align="center">
 
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Student-060195229&bg_color=0b1410&color=f0fdf4&line=3fb950&point=2f81f7&area=true&area_color=166534&hide_border=true&radius=8&custom_title=Contribution%20Activity"
-    alt="GitHub contribution activity"
-    width="100%"
-  />
+  <a href="https://github.com/Student-060195229">
+    View contribution activity on GitHub
+  </a>
 
 </div>
 
