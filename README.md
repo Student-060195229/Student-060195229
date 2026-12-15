@@ -90,7 +90,7 @@ I'm exploring how these fields work together to turn ideas into useful, reliable
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Student-060195229&show_icons=true&hide_border=true&bg_color=0b1410&title_color=3fb950&icon_color=3fb950&text_color=f0fdf4"
+    src="https://github-readme-stats.vercel.app/api?username=Student-060195229&show_icons=true&hide_border=true&bg_color=0b1410&title_color=3fb950&icon_color=3fb950&text_color=f0fdf4&cache_seconds=21600"
     alt="Mu'iz Hilmi's GitHub statistics"
     width="48%"
   />
