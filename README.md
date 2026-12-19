@@ -144,13 +144,13 @@ Technology is a tool. Creating meaningful value is the goal.
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Student-060195229&show_icons=true&hide_border=true&bg_color=0b1410&title_color=3fb950&icon_color=3fb950&text_color=f0fdf4&cache_seconds=21600"
+    src="https://github-readme-stats.vercel.app/api?username=Student-060195229&show_icons=true&hide_border=true&bg_color=0b1410&title_color=3fb950&icon_color=3fb950&text_color=f0fdf4&cache_seconds=3600&cache_bust=20261219"
     alt="Mu'iz Hilmi's GitHub statistics"
     width="48%"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4&cache_seconds=21600"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Student-060195229&layout=compact&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4&cache_seconds=3600&cache_bust=20261219"
     alt="Most used programming languages"
     width="41%"
   />
