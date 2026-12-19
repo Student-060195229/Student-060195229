@@ -101,8 +101,8 @@ My focus includes:
 <div align="left">
 
 <img
-  src="https://skillicons.dev/icons?i=javascript,typescript,python,html,css,php,bash"
-  alt="JavaScript, TypeScript, Python, HTML, CSS, PHP, and Bash"
+  src="https://skillicons.dev/icons?i=javascript,typescript,python,html,css,php,kotlin,bash"
+  alt="JavaScript, TypeScript, Python, HTML, CSS, PHP, kotlin, and Bash"
   height="45"
 />
 
